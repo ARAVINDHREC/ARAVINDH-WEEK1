@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Information Form</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #f2f2f2;
+        }
+
+        .container {
+            width: 400px;
+            margin: auto;
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+            margin-top: 50px;
+        }
+
+        h2 {
+            text-align: center;
+            color: darkblue;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            margin-bottom: 15px;
+        }
+
+        .gender {
+            width: auto;
+        }
+
+        button {
+            padding: 10px;
+            width: 45%;
+            margin: 5px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>Student Information Form</h2>
+
+    <!-- Form -->
+    <form action="submit.html" method="POST" name="studentForm" id="studentForm">
+
+        <!-- Name -->
+        Name:
+        <input type="text" name="student_name" placeholder="Enter your name" required>
+
+        <!-- Email -->
+        Email:
+        <input type="email" name="email" placeholder="Enter your email" required>
+
+        <!-- Branch -->
+        Branch:
+        <select name="branch" required>
+            <option value="">--Select Branch--</option>
+            <option value="CSE">CSE</option>
+            <option value="ECE">ECE</option>
+            <option value="EEE">EEE</option>
+            <option value="MECH">MECH</option>
+        </select>
+
+        <!-- Gender -->
+        Gender:<br>
+        <input type="radio" name="gender" value="Male" class="gender" required> Male
+        <input type="radio" name="gender" value="Female" class="gender"> Female
+        <br><br>
+
+        <!-- Address -->
+        Address:
+        <textarea name="address" rows="4" placeholder="Enter your address" required></textarea>
+
+        <!-- Buttons -->
+        <center>
+            <button type="submit">Submit</button>
+            <button type="reset">Reset</button>
+        </center>
+
+    </form>
+
+</div>
+
+</body>
+</html>

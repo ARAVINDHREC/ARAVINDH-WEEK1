@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Online Book Store</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+        }
+
+        /* Header */
+        .header {
+            background-color: lightblue;
+            padding: 15px;
+            text-align: center;
+        }
+
+        /* Layout */
+        .container {
+            display: flex;
+            height: 90vh;
+        }
+
+        /* Navigation */
+        .nav {
+            width: 20%;
+            background-color: lightgray;
+            padding: 20px;
+        }
+
+        .nav a {
+            display: block;
+            padding: 10px;
+            margin: 5px 0;
+            text-decoration: none;
+            background-color: white;
+            color: black;
+            border-radius: 5px;
+        }
+
+        .nav a:hover {
+            background-color: #ddd;
+        }
+
+        /* Content */
+        .content {
+            width: 80%;
+            padding: 20px;
+        }
+
+        /* Hide all sections */
+        .page {
+            display: none;
+        }
+
+        /* Show active section */
+        .page:target {
+            display: block;
+        }
+
+        /* Default page */
+        #home {
+            display: block;
+        }
+
+        table {
+            border-collapse: collapse;
+            width: 80%;
+        }
+
+        th, td {
+            border: 1px solid black;
+            padding: 10px;
+            text-align: center;
+        }
+
+        th {
+            background-color: green;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- Header -->
+<div class="header">
+    <h1>Online Book Store</h1>
+</div>
+
+<div class="container">
+
+    <!-- Navigation -->
+    <div class="nav">
+        <h3>Menu</h3>
+        <a href="#home">Home</a>
+        <a href="#login">Login</a>
+        <a href="#catalogue">Catalogue</a>
+        <a href="#register">Register</a>
+    </div>
+
+    <!-- Content -->
+    <div class="content">
+
+        <!-- Home -->
+        <div id="home" class="page">
+            <h2>Welcome</h2>
+            <p>Select an option from the menu.</p>
+        </div>
+
+        <!-- Login Page -->
+        <div id="login" class="page">
+            <h2>Login Page</h2>
+            <form>
+                Username:<br>
+                <input type="text"><br><br>
+
+                Password:<br>
+                <input type="password"><br><br>
+
+                <input type="submit" value="Login">
+            </form>
+        </div>
+
+        <!-- Catalogue Page -->
+        <div id="catalogue" class="page">
+            <h2>Book Catalogue</h2>
+
+            <table>
+                <tr>
+                    <th>Book ID</th>
+                    <th>Book Name</th>
+                    <th>Author</th>
+                    <th>Price</th>
+                </tr>
+
+                <tr>
+                    <td>101</td>
+                    <td>HTML Basics</td>
+                    <td>John Smith</td>
+                    <td>₹300</td>
+                </tr>
+
+                <tr>
+                    <td>102</td>
+                    <td>CSS Guide</td>
+                    <td>David Lee</td>
+                    <td>₹400</td>
+                </tr>
+
+                <tr>
+                    <td>103</td>
+                    <td>JavaScript Essentials</td>
+                    <td>Mark Taylor</td>
+                    <td>₹500</td>
+                </tr>
+
+                <tr>
+                    <td>104</td>
+                    <td>Python Programming</td>
+                    <td>James Bond</td>
+                    <td>₹600</td>
+                </tr>
+            </table>
+        </div>
+
+        <!-- Registration Page -->
+        <div id="register" class="page">
+            <h2>Registration Page</h2>
+
+            <form>
+                Name:<br>
+                <input type="text"><br><br>
+
+                Email:<br>
+                <input type="email"><br><br>
+
+                Password:<br>
+                <input type="password"><br><br>
+
+                Gender:<br>
+                <input type="radio" name="gender"> Male
+                <input type="radio" name="gender"> Female<br><br>
+
+                Address:<br>
+                <textarea rows="4" cols="30"></textarea><br><br>
+
+                <input type="submit" value="Register">
+                <input type="reset" value="Reset">
+            </form>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>

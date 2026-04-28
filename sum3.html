@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Anchor and Iframe - Single File</title>
+</head>
+
+<body>
+
+    <h1>Iframe Demo using Anchor Tag</h1>
+
+    <!-- Anchor link to load image inside iframe -->
+    <a href="#" onclick="loadImage()">Click here to view Image</a>
+
+    <br><br>
+
+    <!-- Iframe -->
+    <iframe id="frame1" width="500" height="300" style="border:2px solid black;">
+    </iframe>
+
+    <script>
+        function loadImage() {
+            document.getElementById("frame1").srcdoc = `
+                <html>
+                <body>
+                    <h2>Sample Image</h2>
+                    <img src="https://via.placeholder.com/400"
+                         width="400"
+                         height="250"
+                         alt="Sample Image">
+                </body>
+                </html>
+            `;
+        }
+    </script>
+
+</body>
+</html>
